@@ -12,11 +12,19 @@ class Solution {
         int total = 0;
         
         for(int i = 0;i < s.length();i++){
-            int currentValue = map.get(s.charAt(i));
-            if(i+1 < s.length() && currentValue < map.get(s.charAt(i+1))){
-                total -= currentValue;
+            
+            int currentVal = map.get(s.charAt(i));
+
+            int nextVal = 0; 
+
+            if(i+1 < s.length()){
+                nextVal = map.get(s.charAt(i+1));
+            }
+
+            if(currentVal < nextVal){
+                total -= currentVal;
             }else{
-                total += currentValue;
+                total += currentVal;
             }
         }
         return total;
