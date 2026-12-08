@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0187-repeated-dna-sequences) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0165-compare-version-numbers) |
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0160-intersection-of-two-linked-lists) |
 | [0707-design-linked-list](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0707-design-linked-list) |
 ## Design
@@ -571,4 +574,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/ssinghjeevan143/DSA_Prep/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
