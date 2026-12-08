@@ -6,7 +6,7 @@ class Solution {
         int sum = 0;
         while(n > 0){
             int digit = n % 10;
-            sum += (digit * digit);
+            sum = sum + (digit * digit);
             n /= 10;
         }
         return sum;
@@ -18,12 +18,13 @@ class Solution {
             slow = sumOfSquareOfDigit(slow);
              fast = sumOfSquareOfDigit(sumOfSquareOfDigit(fast));
 
+             if(fast == 1){
+                return true;
+            }
             if(slow == fast){
                 return false;
             }
-            if(fast == 1){
-                return true;
-            }
+           
         }
 
         return true;
